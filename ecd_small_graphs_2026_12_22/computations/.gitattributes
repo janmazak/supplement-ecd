@@ -1,0 +1,3 @@
+# A final tab denotes an empty detail field in the recorded checker output.
+lean_replay/**/*.tsv whitespace=-blank-at-eol
+line_graph_replay_2026_12/lean_control_n5_12.tsv whitespace=-blank-at-eol

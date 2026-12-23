@@ -1,0 +1,10 @@
+name = "ecdPackage"
+version = "0.1.0"
+defaultTargets = ["ecd-check"]
+
+[[lean_lib]]
+name = "ECDPackage"
+
+[[lean_exe]]
+name = "ecd-check"
+root = "Main"

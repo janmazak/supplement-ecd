@@ -1,0 +1,22 @@
+name = "ecd"
+version = "0.1.0"
+defaultTargets = ["MECD"]
+
+[[lean_lib]]
+name = "MECD"
+weakLeanArgs = ["-j1", "-Dweak.linter.unusedVariables=true", "-Dweak.linter.unusedVariables.funArgs=true", "-Dweak.linter.unusedVariables.patternVars=true", "-Dweak.linter.unusedSectionVars=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Cubic"
+globs = ["Cubic.+"]
+
+# External results assumed as axioms, with the definitions they need.
+[[lean_lib]]
+name = "SimpleECD"
+globs = ["SimpleECD.+"]
+weakLeanArgs = ["-j1", "-Dweak.linter.unusedVariables=true", "-Dweak.linter.unusedVariables.funArgs=true", "-Dweak.linter.unusedVariables.patternVars=true", "-Dweak.linter.unusedSectionVars=true"]

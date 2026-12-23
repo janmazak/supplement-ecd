@@ -1,0 +1,26 @@
+quantity	value
+input_archive	computations/order20_ecd3/d04-g03-class2.20.not_ecd3.g6.txtfc.xz
+input_records	31483375
+input_archive_sha256	8be4cdd2cb959069be16ab1c46e7eab33d0f2fbb9db09907cbebf92d08ef8170
+decoded_graph6_sha256	b60898f8c559371bf44b4677c09f400cc9384951663df623c5a172aea2bdd45c
+contains_M	30380130
+no_M	1103245
+no_M_kappa2_lambda2	33504
+no_M_other_connectivity	1069741
+contains_K4_in_no_M_k2l2	33248
+no_K4_in_no_M_k2l2	256
+contains_11pole_after_no_K4	112
+no_K4_no_11pole	144
+candidate_file	thesis_144.g6
+candidate_sha256	1664b43833a9d36e12798013fc69b2a85e6ce28af20d69fa4faf0a60da02a1ae
+reduction_rows	144
+reduction_status	all resolved; input order and graph6 identities verified
+reductions_file	reductions.tsv
+reductions_sha256	db4a5e2af72b36cdbea7c90f26e97ef7873ed1e3b21ea13818bb8fa8ce1af098
+M_stream_seconds	534.70
+M_stream_maxrss_kb	19060
+no_M_kappa_lambda_seconds	7.43
+K4_filter_seconds	0.30
+11pole_filter_seconds	0.04
+checker_build_run_seconds	6.90
+checker_build_run_maxrss_kb	509848

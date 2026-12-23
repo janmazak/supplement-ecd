@@ -1,0 +1,750 @@
+[
+ {
+  "id": "P01",
+  "paper_label": "prop:block",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.block_edge_ncard_even"
+  ]
+ },
+ {
+  "id": "P02",
+  "paper_label": "prop:ecd-colouring-characterization",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.isGeometricECDColoring_iff_localECDColoring",
+   "MECD.hasKECD_iff_exists_localECDColouring"
+  ]
+ },
+ {
+  "id": "P03",
+  "paper_label": "prop:elementary-ecd-bounds",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.P03_ecd_index_bounds",
+   "MECD.simple_ecdIndex_le_quarter"
+  ]
+ },
+ {
+  "id": "P04",
+  "paper_label": "prop:ecd-index-chromatic-index",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.isECDIndex_iff_exists_properEdgeColouring",
+   "MECD.ecd_index_lower_bound_odd_order_regular"
+  ]
+ },
+ {
+  "id": "P05",
+  "paper_label": "lem:conflict-counting",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.exists_critical_conflict_core_bound",
+   "MECD.sparse_conflict_counting",
+   "MECD.cycle_conflict_counting",
+   "MECD.ecdIndex_eq_iInf_chromaticNumber"
+  ]
+ },
+ {
+  "id": "P06",
+  "paper_label": "Degree-sum bound (removed from the paper; retained as an auxiliary Lean result)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.sparse_conflict_counting_and_sparse_upper_of_connected"
+  ]
+ },
+ {
+  "id": "P07",
+  "paper_label": "lem:cycle-length-ecd-bounds",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.P07_cycle_length_bounds"
+  ]
+ },
+ {
+  "id": "P08",
+  "paper_label": "thm:conflict-ecd-bound",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.P08_numerical_bounds",
+   "MECD.P08_two_regular_index_one",
+   "MECD.threeVertexGraph_ecd_structure",
+   "MECD.threeVertexGraph_bound_tight"
+  ]
+ },
+ {
+  "id": "P09",
+  "paper_label": "cor:4-regular-bound",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.P09_four_regular_bound",
+   "MECD.four_regular_order_le_twenty"
+  ]
+ },
+ {
+  "id": "P10",
+  "paper_label": "thm:tree-decomposition-ecd-bound",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.P10_treeDecomposition_bound"
+  ]
+ },
+ {
+  "id": "P11",
+  "paper_label": "disc:planar-ecd-bounds",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.P11_outerplanar_ecd_bound"
+  ]
+ },
+ {
+  "id": "P13",
+  "paper_label": "prop:edge-cut-no-d-edge-colouring",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.not_properEdgeColouring_of_small_odd_boundary",
+   "MECD.not_properEdgeColouring_of_small_odd_cut"
+  ]
+ },
+ {
+  "id": "P14",
+  "paper_label": "prop:4reg-cut-vertex-no-ecd",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.four_regular_cut_vertex_no_ecd"
+  ]
+ },
+ {
+  "id": "P15",
+  "paper_label": "thm:two-edge-cut-decomposition",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.twoEdgeCut_hasKECD_iff",
+   "MECD.twoEdgeCut_ecdIndex_eq_max",
+   "MECD.twoEdgeCut_hasKECD_iff_of_four_dvd",
+   "MECD.ecdIndex_twoEdgeCut_of_odd_inner",
+   "MECD.exists_hasKECD_twoEdgeCut_of_odd_inner_iff"
+  ],
+  "mecd_scope": "finite loopless multigraph, proper two-edge cut, at least one closure with an even number of edges; equivalence for every k, the index equality, and the case of all degrees divisible by four. The edge-insertion application is covered by P37."
+ },
+ {
+  "id": "P16",
+  "paper_label": "prop:odd-pole-substitution",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.vertex_substitution_noECD",
+   "Graph.PoleNoEcd.no_ecd",
+   "MECD.hasOddPassage_iff_noECD"
+  ],
+  "mecd_scope": "loopless 4-regular multigraph base, no connectivity assumption; each piece is H_v-w_v, with H_v loopless 4-regular without an ECD and w_v having four distinct neighbours. Closure equivalence converts these hypotheses to HasOddPassage pieces (E4h)."
+ },
+ {
+  "id": "P17",
+  "paper_label": "prop:paired-reduction",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.FourPoleData.hasKECD_iff_three_reductions_of_ge_two",
+   "MECD.FourPoleData.ecdIndex_eq_pairedMin_of_fourRegular"
+  ],
+  "mecd_scope": "Finite loopless multigraph with a split K5. The equivalence uses the three named pairings for every k >= 2. The index equality assumes 4-regularity."
+ },
+ {
+  "id": "P18",
+  "paper_label": "prop:circulant-parity",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CirculantECD.circulant_fourRegular_even_isECDIndex",
+   "MECD.CirculantECD.circulant_fourRegular_odd_index"
+  ]
+ },
+ {
+  "id": "P19",
+  "paper_label": "prop:circulant-parity",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CirculantECD.circulant_fourPlusTwoRegular_even_isECDIndex",
+   "MECD.CirculantECD.circulant_fourPlusTwoRegular_odd_noECD"
+  ]
+ },
+ {
+  "id": "P20",
+  "paper_label": "thm:circulant-two-hamiltonian-cycles",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantECD.circulant_two_hamiltonian_isECDIndex",
+   "MECD.CirculantECD.circulant_two_hamiltonian_square_class"
+  ]
+ },
+ {
+  "id": "P21",
+  "paper_label": "thm:circulant-12-13",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantECD.circulant_12_isECDIndex",
+   "MECD.CirculantECD.circulant_13_isECDIndex"
+  ]
+ },
+ {
+  "id": "P22",
+  "paper_label": "lem:circulant-rotation-merging",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantRotationMerging.circulant_rotation_merging"
+  ]
+ },
+ {
+  "id": "P23",
+  "paper_label": "thm:circulant-1234",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantECD.circulant_1234_isECDIndex",
+   "MECD.CirculantFourStepsPaper.hasKECD_circFourSteps_odd_ge_thirteen",
+   "MECD.CirculantFourStepsPaper.paperCycles11_spec",
+   "MECD.CirculantFourStepsPaper.hasKECD_circFourSteps_eleven"
+  ]
+ },
+ {
+  "id": "P24",
+  "paper_label": "thm:complete-index",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CirculantECD.complete_isECDIndex"
+  ]
+ },
+ {
+  "id": "P25",
+  "paper_label": "cor:paired-circulant-factors",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.PairedCirculant.ecdIndex_pairedCirculant",
+   "MECD.ecdIndex_pairedCirculant_of_two_hamiltonian"
+  ]
+ },
+ {
+  "id": "P26",
+  "paper_label": "prop:fg-edge-colouring",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Meredith.exists_properColouring_expansion_iff"
+  ]
+ },
+ {
+  "id": "P27",
+  "paper_label": "prop:fg-vertex-connectivity",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Meredith.expansion_isVertexConnectedAt_of_pos"
+  ],
+  "mecd_scope": "finite nonempty loopless multigraph with an incidence labelling encoding d-regularity, d >= 1 (d = 1 in MECD/MeredithConnectivityOne.lean)"
+ },
+ {
+  "id": "P28",
+  "paper_label": "lem:bipartite-ecd-index",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.ecdIndex_eq_maxDegree_div_two_of_eulerian_bipartite"
+  ]
+ },
+ {
+  "id": "P29",
+  "paper_label": "thm:eulerian-expand-ecd",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Meredith.eulerian_expand_ecd",
+   "MECD.Meredith.eulerian_expand_ecd_long_cycle"
+  ]
+ },
+ {
+  "id": "P30",
+  "paper_label": "thm:exact-expand-ecd",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.exact_expand_ecd",
+   "MECD.threeVertexGraph_two_expansion"
+  ]
+ },
+ {
+  "id": "P31",
+  "paper_label": "lem:iterated-expansion",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Meredith.iterated_expansion_family",
+   "MECD.Meredith.iterated_expansion_order_strict"
+  ]
+ },
+ {
+  "id": "P32",
+  "paper_label": "thm:maximally-vertex-connected-families",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Meredith.maximallyConnectedFamily",
+   "MECD.Meredith.maximallyConnectedFamily_of_seed",
+   "MECD.Seeds.seed_three",
+   "MECD.Seeds.seed_uniform",
+   "MECD.Seeds.w3_class2",
+   "MECD.Seeds.w3_edgeConn",
+   "MECD.Seeds.wWP_class2",
+   "MECD.Seeds.wWP_edgeConn",
+   "MECD.Seeds.wWP_not_class2"
+  ]
+ },
+ {
+  "id": "P33",
+  "paper_label": "thm:three-vertex-multigraphs",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.threeVertexGraph_regular_exact_index",
+   "MECD.NativeHt.nativeHt_ecdIndex",
+   "MECD.NativeHt.nativeHt_simple",
+   "MECD.NativeHt.nativeHt_maxDegree"
+  ],
+  "mecd_scope": "three-vertex seed lemma (original label retained); twice-subdivision observation removed from the article, with NativeHt endpoints retained as additional audit coverage. The full regular-replacement theorem is covered by P38."
+ },
+ {
+  "id": "P34",
+  "paper_label": "lem:line-graphs",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.LineGraphECD.hasKECD_lineGraph_of_properEdgeColouring"
+  ]
+ },
+ {
+  "id": "P35",
+  "paper_label": "thm:exact-class1-line-graph-index",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.LineGraphECD.ecdIndex_lineGraph_of_connected_classOne_regular_edgeParity"
+  ]
+ },
+ {
+  "id": "P36",
+  "paper_label": "Prose at start of sec:r-graphs, Ref: yet its line graph has no ecd",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.LineGraphCompleteObstruction.proposition36_lineGraphCompleteGraph_noECD"
+  ],
+  "mecd_scope": "simple complete graph K_{4k+3}, k >= 1; line graph on the shared Graph with edge identities (E6). The paper gives the obstruction in running text by counting edges in the line graph."
+ },
+ {
+  "id": "P37",
+  "paper_label": "Edge-insertion form of thm:two-edge-cut-decomposition",
+  "annotation": "proved in Lean (auxiliary result)",
+  "mecd_declarations": [
+   "MECD.ecdIndex_edgeInsertion"
+  ],
+  "mecd_scope": "finite actual vertex and edge sets of loopless input graphs; the concrete disjoint-union edge insertion preserves the maximum index when the input edge counts are not both odd. Even vertex degrees are unnecessary."
+ },
+ {
+  "id": "P38",
+  "paper_label": "thm:simple-regular-large-index",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RegularReplacement.full_theorem18"
+  ],
+  "mecd_scope": "the concrete full replacement graph for each positive t is finite and simple, is 4t-regular, has index 3t, and has exact vertex and edge connectivity two (level two and failure at level three)."
+ },
+ {
+  "id": "P39",
+  "paper_label": "lem:regular-edge-replacement",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.GeneralRegularReplacement.regular_edge_replacement",
+   "MECD.GeneralRegularReplacement.full_isVertexConnectedAt_two"
+  ],
+  "mecd_scope": "The concrete replacement graph has finite actual vertex and edge sets, is simple and 2k-regular, and preserves edge parity and ecd index. It uses a fresh gadget for each actual seed edge, including parallel edges. It is 2-vertex-connected if G has at least two vertices and stays connected after deleting any one of them."
+ },
+ {
+  "id": "P40",
+  "paper_label": "Existence encoding in app:clauses (clauses 1-4)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.SATEncoding.existenceClauses_satisfiable_iff",
+   "MECD.SATEncoding.existenceClauses_symmetry_satisfiable_iff"
+  ]
+ },
+ {
+  "id": "P41",
+  "paper_label": "k-ecd encoding in app:clauses (clauses 1-6)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.SATEncoding.boundedClauses_satisfiable_iff",
+   "MECD.SATEncoding.boundedClauses_symmetry_satisfiable_iff"
+  ]
+ },
+ {
+  "id": "P42",
+  "paper_label": "cor:cut-vertex-no-k-ecd",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.cutVertex_not_properEdgeColouring",
+   "MECD.cutVertex_not_hasKECD"
+  ],
+  "mecd_scope": "connected finite loopless multigraph."
+ },
+ {
+  "id": "P43",
+  "paper_label": "2k-regular graph with a cut vertex and no ecd, k >= 3 (sec:connectivity-1)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.exists_cutVertex_noECD"
+  ]
+ },
+ {
+  "id": "P44",
+  "paper_label": "2k-regular graph with a cut vertex and index k+1, k >= 3 (sec:connectivity-1)",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.exists_cutVertex_index_succ"
+  ]
+ },
+ {
+  "id": "P45",
+  "paper_label": "Steps j, m+j modulo 3m (sec:circulants)",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CirculantExamples.ecdIndex_circulant_steps_mod_three_mul"
+  ]
+ },
+ {
+  "id": "P46",
+  "paper_label": "Running text of Sections 1, 2, 8 and 12: degrees, loops, components, 2-edge cuts, paired reductions",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.even_degree_of_cycleDecomposition",
+   "MECD.no_ecd_of_isLoopAt",
+   "MECD.hasKECD_iff_of_no_crossing_edges",
+   "MECD.ecdIndex_eq_max_of_no_crossing_edges",
+   "MECD.complete_five_no_ecd",
+   "MECD.properTwoEdgeCut_of_no_cutVertex",
+   "MECD.five_le_ncard_of_two_edge_cut",
+   "MECD.degree_sideClosure",
+   "MECD.hexagon_closures_example",
+   "MECD.FourPoleData.degree_reduced",
+   "MECD.nonempty_fourPoleData_of_K4"
+  ]
+ },
+ {
+  "id": "P47",
+  "paper_label": "Line graphs of multigraphs (text of sec:line-graphs and of the census section)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.degree_lineMultigraph",
+   "MECD.lineMultigraph_connected",
+   "MECD.isCutVertex_lineMultigraph_of_isBridge",
+   "MECD.lineMultigraph_no_ecd_of_isBridge",
+   "MECD.lineMultigraph_not_hasKECD_three_of_cutVertex"
+  ]
+ },
+ {
+  "id": "P48",
+  "paper_label": "Remarks on the SAT encodings (app:clauses)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.SATEncoding.localExistenceClauses_insufficient",
+   "MECD.SATEncoding.BoundedClauses.partner_unique",
+   "MECD.SATEncoding.BoundedSymmetry.smallest_edge",
+   "MECD.SATEncoding.existenceClauseCount_le",
+   "MECD.SATEncoding.boundedClauseCount_le"
+  ],
+  "mecd_scope": "The clause counts are formulas written from the clause lists, without clauses for symmetry breaking."
+ },
+ {
+  "id": "P49",
+  "paper_label": "Orders, sizes and growth of the conflict bound (text of the sections on expansions and upper bounds)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.expansion_simple_regular_order_size",
+   "MECD.full_order",
+   "MECD.conflictBound_full_quadratic",
+   "MECD.conflictBound_circulant_one_two"
+  ]
+ },
+ {
+  "id": "P50",
+  "paper_label": "prop:census-index-three",
+  "annotation": "proved in Lean assuming the computed census facts",
+  "mecd_declarations": [
+   "MECD.hasKECD_three_or_no_ecd"
+  ],
+  "mecd_scope": "The hypothesis CensusFacts states what was computed; it is not checked in Lean."
+ },
+ {
+  "id": "P51",
+  "paper_label": "Published constructions by vertex substitution (text after prop:odd-pole-substitution)",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.PoleChains.doubledCycle_substitution_noECD",
+   "MECD.PoleChains.chain_hasOddPassage",
+   "MECD.PoleChains.completeBipartite_chain_substitution_noECD",
+   "MECD.PoleChains.ncard_pieceSubst_mod_four",
+   "MECD.PoleChains.complete_five_substitution"
+  ]
+ },
+ {
+  "id": "P52",
+  "paper_label": "lem:quotient-steps",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CayleySteps.ecdIndex_cayley_of_quotient_pairs"
+  ]
+ },
+ {
+  "id": "P53",
+  "paper_label": "lem:pair-steps",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CayleySteps.hasKECD_three_mul_of_fourRegular"
+  ],
+  "mecd_scope": "The 4-regular case is a hypothesis, as in the paper."
+ },
+ {
+  "id": "P54",
+  "paper_label": "lem:interval",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantOdd.hasKECD_circulant_interval"
+  ]
+ },
+ {
+  "id": "P55",
+  "paper_label": "lem:odd-relation",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantOdd.hasKECD_circulant_of_short_odd_relation"
+  ],
+  "mecd_scope": "Simplicity and connectivity follow from the other hypotheses and are not assumed."
+ },
+ {
+  "id": "P56",
+  "paper_label": "lem:finding-relation",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantOdd.exists_short_odd_relation_or_exceptional"
+  ],
+  "mecd_scope": "Simplicity is stated as nonzero steps; the finite part is checked by the kernel."
+ },
+ {
+  "id": "P57",
+  "paper_label": "lem:invertible-steps",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CirculantOdd.hasKECD_circulant_of_invertible"
+  ],
+  "mecd_scope": "Simplicity is stated as nonzero steps."
+ },
+ {
+  "id": "P58",
+  "paper_label": "thm:abelian",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CayleySteps.ecdIndex_abelian_odd",
+   "MECD.CayleySteps.isECDIndex_cayley_four_odd",
+   "MECD.CayleySteps.ecdIndex_cayley_odd_bounds",
+   "MECD.CayleySteps.ecdIndex_cayley_bounds"
+  ],
+  "mecd_scope": "The first two results take an arbitrary connection set in a finite abelian group and exclude K_5 up to isomorphism. The proof enumerates the neighbours of zero in opposite pairs to apply the signed-step bound."
+ },
+ {
+  "id": "P59",
+  "paper_label": "lem:gadget-contraction",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.contractSet_coloured",
+   "MECD.Section8.contractSet_local",
+   "MECD.Section8.contractSet_hasKECD"
+  ],
+  "mecd_scope": "For any specified decomposition and cycle colouring, every surviving edge keeps its colour. The local form even preserves the alternating bit on each edge."
+ },
+ {
+  "id": "P60",
+  "paper_label": "lem:prescribed-cycle",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.exists_prescribed_cycle"
+  ],
+  "mecd_scope": "F is a finite simple graph, as girth at least 3 implies. The proof draws the cycle edge by edge, so the graph stays simple and the steps are counted by the number of edges drawn."
+ },
+ {
+  "id": "P61",
+  "paper_label": "lem:gadget-index-bound",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.Gadgets.ecdIndex_lower_bound"
+  ],
+  "mecd_scope": "H is a nonempty finite loopless multigraph; the gadgets are arbitrary finite loopless multigraphs, given on subsets of one common type. Their connectedness is not needed."
+ },
+ {
+  "id": "P62",
+  "paper_label": "thm:index-transfer",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.index_transfer"
+  ],
+  "mecd_scope": "Connectivity is stated by vertex deletion (2 holds, 3 fails) and by the size of a smallest edge cut. The correspondence of short cycles is given by explicit maps of vertices and edges."
+ },
+ {
+  "id": "P63",
+  "paper_label": "thm:large-girth",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.large_girth"
+  ],
+  "mecd_scope": "Connectivity as in P62."
+ },
+ {
+  "id": "P64",
+  "paper_label": "lem:transfer-gadget",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.gadget_lemma"
+  ],
+  "mecd_scope": "The condition k at least 3 follows from 2 <= r < k. The cycles in (iii) are simple graphs on the vertices of F with pairwise disjoint edge sets."
+ },
+ {
+  "id": "P65",
+  "paper_label": "lem:cycle-marks",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CubicLine.exists_marks_line_cycles",
+   "MECD.CubicLine.exists_represents",
+   "MECD.CubicLine.exists_marks_trailColouring",
+   "MECD.CubicLine.exists_marks_oneSplit",
+   "MECD.CubicLine.split_cycles",
+   "MECD.CubicLine.tourCycles_of_marks",
+   "MECD.CubicLine.trail_piece_partition",
+   "MECD.CubicLine.tour_decomposition"
+  ],
+  "mecd_scope": "Given the complementary perfect matching, exists_represents orients the factor. In the actual line multigraph, one simultaneous choice of marks partitions each factor trail into at most two elementary even cycles with specified edge sets, vertex sets and lengths. Different pieces of one colour are vertex-disjoint. For every alternating arc colouring the red and blue subgraphs separately have a decomposition into vertex-disjoint cycles."
+ },
+ {
+  "id": "P66",
+  "paper_label": "lem:arc-colours",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CubicLine.exists_arcColours"
+  ],
+  "mecd_scope": "The two matching classes have inclusion-minimal union. Signs propagate along the two forests of P74. Even tours are expressed by sums over the marks of all labellings constant along the tours."
+ },
+ {
+  "id": "P67",
+  "paper_label": "thm:markstrom",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CubicLine.ecdIndex_lineMultigraph_le_four"
+  ],
+  "mecd_scope": "Finite loopless cubic multigraph with no one-edge cut; it may be disconnected. The line graph is lineMultigraph, with one edge for each vertex and pair of distinct edges at it."
+ },
+ {
+  "id": "P68",
+  "paper_label": "thm:r-graphs",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.RLine.ecdIndex_lineMultigraph_rGraph_le"
+  ],
+  "mecd_scope": "G may be disconnected. The line graph is lineMultigraph. The perfect matching for r = 1 mod 4 is taken from (2.2) instead of (2.1)."
+ },
+ {
+  "id": "P69",
+  "paper_label": "lem:euler-line",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.hasECD_lineMultigraph_iff"
+  ],
+  "mecd_scope": "Existence of an ecd is stated as an ecd with some number of colours."
+ },
+ {
+  "id": "P70",
+  "paper_label": "lem:transition-tours",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.exists_tours"
+  ],
+  "mecd_scope": "Stated for the darts of the graph. Tours are given by transition systems; being an Euler tour in each component, and T_v being a Hamilton cycle, are stated by closed sets of darts."
+ },
+ {
+  "id": "P71",
+  "paper_label": "lem:insert-four",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.insert_four_exact",
+   "MECD.RLine.insert_four"
+  ],
+  "mecd_scope": "The edge partitions are multiset identities. With exactly k six-cycles the insertion gives exactly k+1, on the same witness as the edge partition. The second theorem is the upper-bound corollary."
+ },
+ {
+  "id": "P72",
+  "paper_label": "lem:clique-detours",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.clique_cycles",
+   "MECD.RLine.clique_detours"
+  ],
+  "mecd_scope": "T is a cyclic list of vertices with labels. Its length is at least 7 and 3 modulo 4."
+ },
+ {
+  "id": "P73",
+  "paper_label": "prop:odd-colours-line",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.ecdIndex_lineMultigraph_le_of_flow"
+  ],
+  "mecd_scope": "Delta is any upper bound on the degrees. G need not be connected."
+ },
+ {
+  "id": "P74",
+  "paper_label": "lem:matching-forests",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.CubicLine.matching_forests"
+  ],
+  "mecd_scope": "Matching edges are represented by both ends. A forest after contraction is expressed by the absence of a nonempty even subgraph. Degree parity is tested on every union of cycles of the 2-factor."
+ },
+ {
+  "id": "P75",
+  "paper_label": "lem:tours-at-vertex",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.RLine.tours_at_vertex"
+  ],
+  "mecd_scope": "For any Euler transition systems (TourPre), each vertex has one dart closure per type. Each incident dart belongs to exactly two labelled pairs. Parallel transitions are allowed. No Hamiltonicity hypothesis is used."
+ },
+ {
+  "id": "P76",
+  "paper_label": "Abelian Cayley graphs in the abstract and introduction",
+  "annotation": "proved in Lean from cited axioms",
+  "mecd_declarations": [
+   "MECD.CayleySteps.cayley_degree",
+   "MECD.CayleySteps.cayley_even_edge_colouring",
+   "MECD.CayleySteps.isECDIndex_cayley_even",
+   "MECD.CayleySteps.hasECD_cayley_iff"
+  ],
+  "mecd_scope": "Every finite abelian group and every connection set, including redundant steps and involutions. The proof uses a subgroup of index two, Vizing and Koenig in the even-order case. The classification includes degree zero and the K_5 obstruction."
+ },
+ {
+  "id": "P77",
+  "paper_label": "rem:parallel-line",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.SimpleLineRemark.simple_line_degree",
+   "MECD.SimpleLineRemark.twoVertexFive_isRGraph",
+   "MECD.SimpleLineRemark.twoVertexFive_edgeMultiplicity",
+   "MECD.SimpleLineRemark.twoVertexFive_simpleLineGraph_isK5",
+   "MECD.SimpleLineRemark.twoVertexFive_simpleLineGraph_noECD"
+  ],
+  "mecd_scope": "The simple line graph is obtained by suppressing parallel edges of lineMultigraph. The five parallel edges give a 5-graph with simple line graph isomorphic to K_5."
+ },
+ {
+  "id": "P78",
+  "paper_label": "rem:order-girth",
+  "annotation": "proved in Lean",
+  "mecd_declarations": [
+   "MECD.Section8.exists_gadget_core",
+   "MECD.Section8.large_girth_of_order",
+   "MECD.Section8.exp_le_orderThreshold",
+   "MECD.Section8.orderThreshold_le_exp",
+   "MECD.Section8.growthBase_gt_one",
+   "MECD.Section8.large_girth_log_order"
+  ],
+  "mecd_scope": "The order is exactly n for every n at least (4g-3)N(d/2,g) with 4 dividing dn. Odd gadget orders are allowed. The explicit base 32(d/2) gives the logarithmic girth bound."
+ }
+]

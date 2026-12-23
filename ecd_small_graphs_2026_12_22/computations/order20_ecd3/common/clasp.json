@@ -1,0 +1,8 @@
+{
+  "sat_solvers": [
+    {
+      "solver_type": "INTERNAL_CLASP",
+      "certify_unsat": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "historical_computational_observation",
+  "base_graph_class": {
+    "order": 38,
+    "girth_at_least": 5,
+    "cyclic_edge_connectivity_at_least": 4,
+    "graph_type": "snark"
+  },
+  "base_graph_count": 1051945967,
+  "method": "For each base graph, form its simple line graph and test whether it has an even-cycle decomposition of index at most 3.",
+  "line_graph": {
+    "vertices": 57,
+    "degree": 4
+  },
+  "chunks_completed": 52598,
+  "chunks_total": 52598,
+  "rejected_count": 0,
+  "reported_outcome": "No line graph failed the test.",
+  "conditional_conclusion": "Each tested line graph has ECD index exactly 3, using the odd-order lower bound.",
+  "limitations": [
+    "Historical result; not an independently certified census.",
+    "Input graph records and ECD witnesses were not retained, so input identity and per-graph decisions cannot be checked independently.",
+    "Integrity checking was disabled.",
+    "The historical solver was not independently audited.",
+    "The reported count and outcome have not been independently reproduced."
+  ]
+}

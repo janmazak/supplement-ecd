@@ -1,0 +1,6 @@
+bases_all 7849
+bases_connected 7848
+line_graphs 7849
+line_graph_shape_ok 7849
+class1_witness_8_colourable 7848
+chromatic_index_above_8 1

@@ -1,0 +1,17 @@
+order 14
+input_zst_sha256 d79b97e5d445e90209514d253d6b0a2804034cfbe40a656008f57da4742a5efc
+class2_records 197
+connected_simple 197
+class2_used 197
+cut_annotated 197
+line_graphs 197
+ecd_annotated 197
+line_graph_shape_ok 197
+order 14
+graphs 197
+with_cut_vertex 42
+cut_vertex_distribution 0:155, 1:42
+ecd_index_distribution 3:155, 4:42
+crosstab cut/ecd=4:42, no-cut/ecd=3:155
+claim_violations 0
+claim_index4_iff_cut_vertex holds

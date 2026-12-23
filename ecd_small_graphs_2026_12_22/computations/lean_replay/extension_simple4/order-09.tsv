@@ -1,0 +1,17 @@
+input_index	graph6	n	m	status	checked_bounds	elapsed_sec	detail
+1	H~o_g[N	9	18	UNSAT	3:UNSAT@0.070s,4:UNSAT@0.110s	0.181	
+2	H}op_[N	9	18	SAT	3:SAT@0.048s	0.049	
+3	H}opOkN	9	18	SAT	3:SAT@0.044s	0.045	
+4	H~`HOkN	9	18	SAT	3:SAT@0.045s	0.045	
+5	H}h_okN	9	18	SAT	3:SAT@0.047s	0.047	
+6	H}hPOkN	9	18	SAT	3:SAT@0.048s	0.048	
+7	H}hPGsN	9	18	SAT	3:SAT@0.047s	0.047	
+8	H}h@gwN	9	18	SAT	3:SAT@0.045s	0.045	
+9	H}h@G{]	9	18	SAT	3:SAT@0.043s	0.043	
+10	H}`HpWV	9	18	SAT	3:SAT@0.051s	0.051	
+11	H}`H`[]	9	18	SAT	3:SAT@0.050s	0.050	
+12	H}`@xW\	9	18	SAT	3:SAT@0.049s	0.050	
+13	H{dQ`[m	9	18	SAT	3:SAT@0.048s	0.048	
+14	H{dQXgj	9	18	SAT	3:SAT@0.047s	0.047	
+15	H{dQXcl	9	18	SAT	3:SAT@0.043s	0.044	
+16	H{`Y`sm	9	18	SAT	3:SAT@0.043s	0.044	
